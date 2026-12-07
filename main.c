@@ -1,19 +1,12 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include "load.h"
-#ifdef _WIN32
 #define ARRAY_LIB "arraylib.dll"
 #define MATRIX_LIB "matrixlib.dll"
-#else
-#define ARRAY_LIB "./libarray.so"
-#define MATRIX_LIB "./libmatrix.so"
-#endif
 int main(void)
 {
     int choice = -1, res, ch;
-#ifdef _WIN32
     system("chcp 65001 > nul");
-#endif
     do
     {
         printf("\nВыберите режим работы:\n");
